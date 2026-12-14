@@ -39,7 +39,7 @@ export default {
             <div class="level-container">
                 <div class="level" v-if="level">
                     <h1>{{ level.name }}</h1>
-                    <LevelAuthors :author="level.author" :verifier="level.verifier"></LevelAuthors>
+                    <LevelAuthors :author="level.author" :verifier="level.verifier" :gamename="level.gamename"></LevelAuthors>
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
                     <h2>Records</h2>
                     <table class="records">
