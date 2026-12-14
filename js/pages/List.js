@@ -42,13 +42,6 @@ export default {
                     <LevelAuthors :author="level.author" :verifier="level.verifier" :gamename="level.gamename"></LevelAuthors>
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
                     <h2>Records</h2>
-                    <table class="records">
-                        <tr v-for="record in level.records" class="record">
-                            <td class="user">
-                                <a :href="record.link" target="_blank" class="type-label-lg">{{ record.user }}</a>
-                            </td>
-                        </tr>
-                    </table>
                 </div>
                 <div v-else class="level" style="height: 100%; justify-content: center; align-items: center;">
                     <p>(ノಠ益ಠ)ノ彡┻━┻</p>
