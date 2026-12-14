@@ -4,6 +4,9 @@
     "verifier": "maybe consider inserting [a name]",
     "gamename": "Five Nights At Wario's McDonalds",
     "verification": "https://www.youtube.com/watch?v=CdQ1j0vobGY",
+    "creators": ["MLS_FNAW"],
+    "percentToQualify": "100",
+    "gamelink": "https://gamejolt.com/games/FiveNightsAtWariosMcdonalds/619793",
     "records": [
     ]
 }
