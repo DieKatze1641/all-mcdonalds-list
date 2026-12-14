@@ -84,22 +84,8 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>Important Notes</h3>
-                    <p>
-                        This list is a ranking of the sloppiest modes on the AML, according to their rankings on the 90/10 split.
-                    </p>
-                    <p>
-                        Modes not placed on the AML can also place if they are sloppy enough.
-                    </p>
-                    <p>
-                        For a mode to be considered "sloppy", it needs to be low quality AND made in either Scratch or Roblox. If a mode is prevented from placing on the MML Main List due to being low quality, it can place here, although some games on the Main List may still place here.
-                    </p>
-                    <p>
-                        Examples of games able to place: One Night At Mr.Hugs, any of DieKatze1641's games, Sunken Custom Night.
-                    </p>
-                    <p>
-                        Examples of games not able to place: One Night at Mr. Hugs: But Better!, Five Nights at The Gang's, FNATG: Reborn, One Night at Chica's Magic Rainbow's.
-                    </p>
+                    <h3>Rules</h3>
+                    <p>Modes have to be related to mcdonalds somehow</p>
                 </div>
             </div>
         </main>
